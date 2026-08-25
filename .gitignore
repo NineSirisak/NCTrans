@@ -17,3 +17,7 @@ yarn-error.log*
 # Local recovery backups
 package.json.backup.*
 package-lock.json.backup.*
+
+# Local recovery backups
+package.json.backup.*
+package-lock.json.backup.*
